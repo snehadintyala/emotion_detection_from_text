@@ -1,0 +1,107 @@
+# -------------------------
+# Python / virtual env
+# -------------------------
+venv/
+.env
+.env.*
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+.python-version
+
+# -------------------------
+# Packaging / build
+# -------------------------
+build/
+dist/
+*.egg-info/
+pip-wheel-metadata/
+*.whl
+
+# -------------------------
+# Testing / tools
+# -------------------------
+.pytest_cache/
+.coverage*
+htmlcov/
+.mypy_cache/
+.ruff_cache/
+.pyre/
+.tox/
+
+# -------------------------
+# Jupyter / notebooks
+# -------------------------
+**/.ipynb_checkpoints/
+# (If you won’t track notebooks at all, uncomment next line)
+# *.ipynb
+
+# -------------------------
+# Caches / logs
+# -------------------------
+*.log
+.cache/
+**/wandb/
+~/.cache/
+
+# -------------------------
+# Project artifacts
+# Keep only metrics.json + plots (/artifacts/plots/*)
+# -------------------------
+artifacts/runs/
+artifacts/checkpoints/
+artifacts/tmp/
+artifacts/*.pt
+artifacts/*.bin
+artifacts/*.safetensors
+
+# -------------------------
+# Models
+# DO NOT ignore tokenizer/config/thresholds (needed for inference)
+# Ignore large weights unless using Git LFS
+# -------------------------
+models/**/pytorch_model.bin
+models/**/model.safetensors
+models/**/optimizer.pt
+models/**/trainer_state.json
+models/**/checkpoint-*/
+# keep these:
+!models/**/config.json
+!models/**/tokenizer.json
+!models/**/tokenizer_config.json
+!models/**/vocab.txt
+!models/**/special_tokens_map.json
+!models/**/merges.txt
+!models/**/thresholds.json
+
+# -------------------------
+# OS / IDE
+# -------------------------
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.code-workspace
+
+# -------------------------
+# Data (if you create local data dir)
+# -------------------------
+data/
+datasets/
+# keep small metadata or README files if needed
+!data/*.md
+!datasets/*.md
+
+# -------------------------
+# Videos / large media (prefer Releases or Git LFS)
+# -------------------------
+*.mp4
+*.mov
+*.avi
+
+# -------------------------
+# Node (in case you add a minimal frontend later)
+# -------------------------
+node_modules/
